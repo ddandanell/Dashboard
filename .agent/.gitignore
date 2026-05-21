@@ -1,0 +1,10 @@
+# Secrets
+.env
+*.env.local
+
+# Runtime and logs
+*.log
+
+# OS and editor
+.DS_Store
+.vscode/
